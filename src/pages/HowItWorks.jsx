@@ -23,10 +23,10 @@ const HowItWorks = () => {
           <span className="eyebrow" data-i18n="hiw.eyebrow">
             How It Works
           </span>
-          <h1>
+          <h1 data-i18n-html="hiw_page.hero_title">
             Your property journey <em>made simple.</em>
           </h1>
-          <p className="section-lead">
+          <p className="section-lead" data-i18n="hiw_page.hero_lead">
             From your first search to your next move, SpeddyProp keeps every step clear, fast, and
             organized on mobile.
           </p>
@@ -38,9 +38,13 @@ const HowItWorks = () => {
         <div className="container">
           <div className="row g-5 align-items-stretch timeline-split">
             <div className="col-lg-5" data-reveal="left">
-              <span className="eyebrow">Step-By-Step Process</span>
-              <h2 className="section-title">Five simple steps from download to move.</h2>
-              <p className="section-lead">
+              <span className="eyebrow" data-i18n="hiw_page.process_eyebrow">
+                Step-By-Step Process
+              </span>
+              <h2 className="section-title" data-i18n="hiw_page.process_title">
+                Five simple steps from download to move.
+              </h2>
+              <p className="section-lead" data-i18n="hiw_page.process_lead">
                 Follow a straightforward mobile workflow built to eliminate guesswork and keep your
                 favourite properties in one place.
               </p>
@@ -78,8 +82,8 @@ const HowItWorks = () => {
                 <article className="timeline-item" data-step>
                   <span className="timeline-num">03</span>
                   <div className="timeline-body">
-                    <h3>Discover Property Details</h3>
-                    <p>
+                    <h3 data-i18n="hiw_page.step3_title">Discover Property Details</h3>
+                    <p data-i18n="hiw_page.step3_desc">
                       View photos, room counts, and key features for each listing together in one
                       clean screen.
                     </p>
@@ -88,8 +92,8 @@ const HowItWorks = () => {
                 <article className="timeline-item" data-step>
                   <span className="timeline-num">04</span>
                   <div className="timeline-body">
-                    <h3>Compare Your Options</h3>
-                    <p>
+                    <h3 data-i18n="hiw_page.step4_title">Compare Your Options</h3>
+                    <p data-i18n="hiw_page.step4_desc">
                       Save your favourite homes and apartments so you can weigh what matters most
                       side by side.
                     </p>
@@ -114,8 +118,12 @@ const HowItWorks = () => {
       <section className="section-pad surface-navy">
         <div className="container">
           <div className="text-center mx-auto mb-5 head-narrow" data-reveal>
-            <span className="eyebrow eyebrow--light">Why It Feels Effortless</span>
-            <h2 className="section-title">How SpeddyProp simplifies property discovery.</h2>
+            <span className="eyebrow eyebrow--light" data-i18n="hiw_page.effortless_eyebrow">
+              Why It Feels Effortless
+            </span>
+            <h2 className="section-title" data-i18n="hiw_page.effortless_title">
+              How SpeddyProp simplifies property discovery.
+            </h2>
           </div>
           <div className="row g-4">
             <div className="col-md-4" data-reveal>
@@ -123,8 +131,8 @@ const HowItWorks = () => {
                 <div className="sp-card-icon">
                   <i className="fa-solid fa-layer-group" aria-hidden="true" />
                 </div>
-                <h3>Consistent Layout</h3>
-                <p>
+                <h3 data-i18n="hiw_page.card1_title">Consistent Layout</h3>
+                <p data-i18n="hiw_page.card1_desc">
                   Every listing follows a uniform structure so you never waste time hunting for
                   basic details.
                 </p>
@@ -135,8 +143,8 @@ const HowItWorks = () => {
                 <div className="sp-card-icon">
                   <i className="fa-solid fa-sliders" aria-hidden="true" />
                 </div>
-                <h3>Fast Filtering</h3>
-                <p>
+                <h3 data-i18n="hiw_page.card2_title">Fast Filtering</h3>
+                <p data-i18n="hiw_page.card2_desc">
                   Switch between All, Houses, and Apartments or search a location in seconds.
                 </p>
               </article>
@@ -146,8 +154,8 @@ const HowItWorks = () => {
                 <div className="sp-card-icon">
                   <i className="fa-solid fa-heart" aria-hidden="true" />
                 </div>
-                <h3>Always Organized</h3>
-                <p>
+                <h3 data-i18n="hiw_page.card3_title">Always Organized</h3>
+                <p data-i18n="hiw_page.card3_desc">
                   Keep your saved shortlist ready whenever you visit neighbourhoods or compare
                   options.
                 </p>
@@ -162,23 +170,31 @@ const HowItWorks = () => {
         <div className="container">
           <div className="row align-items-center g-5">
             <div className="col-lg-6" data-reveal="left">
-              <span className="eyebrow">App Interface</span>
-              <h2 className="section-title">Explore the SpeddyProp mobile experience.</h2>
-              <p className="section-lead">
+              <span className="eyebrow" data-i18n="hiw_page.app_eyebrow">
+                App Interface
+              </span>
+              <h2 className="section-title" data-i18n="hiw_page.app_title">
+                Explore the SpeddyProp mobile experience.
+              </h2>
+              <p className="section-lead" data-i18n="hiw_page.app_lead">
                 Built from the ground up for comfortable one-handed browsing on your phone.
               </p>
               <ul className="check-list">
                 <li>
                   <i className="fa-solid fa-check" aria-hidden="true" />
-                  <span>Instant search bar for location or property</span>
+                  <span data-i18n="hiw_page.app_check1">
+                    Instant search bar for location or property
+                  </span>
                 </li>
                 <li>
                   <i className="fa-solid fa-check" aria-hidden="true" />
-                  <span>Quick category chips and featured property cards</span>
+                  <span data-i18n="hiw_page.app_check2">
+                    Quick category chips and featured property cards
+                  </span>
                 </li>
                 <li>
                   <i className="fa-solid fa-check" aria-hidden="true" />
-                  <span>
+                  <span data-i18n="hiw_page.app_check3">
                     Clean bottom navigation for Home, Search, Favourites, and Profile
                   </span>
                 </li>
@@ -280,11 +296,13 @@ const HowItWorks = () => {
       <section className="section-pad journey-section">
         <div className="container">
           <div className="text-center mx-auto mb-5 head-narrow" data-reveal>
-            <span className="eyebrow">Your Search Journey</span>
+            <span className="eyebrow" data-i18n="hiw_page.journey_eyebrow">
+              Your Search Journey
+            </span>
             <h2 className="section-title journey-title" data-i18n-html="hero.tagline">
               FIND <b>|</b> MATCH <b>|</b> MOVE
             </h2>
-            <p className="section-lead mx-auto mt-3">
+            <p className="section-lead mx-auto mt-3" data-i18n="hiw_page.journey_lead">
               From your first search to your front door — three seamless stages designed around how
               you actually look for a home.
             </p>
@@ -301,16 +319,19 @@ const HowItWorks = () => {
                     <div className="journey-icon" aria-hidden="true">
                       <i className="fa-solid fa-magnifying-glass" />
                     </div>
-                    <span className="journey-pill">01 &middot; Find</span>
+                    <span className="journey-pill" data-i18n-html="hiw_page.j1_pill">
+                      01 &middot; Find
+                    </span>
                   </div>
-                  <h3>Discover Options</h3>
-                  <p>
+                  <h3 data-i18n="hiw_page.j1_title">Discover Options</h3>
+                  <p data-i18n="hiw_page.j1_desc">
                     Explore available homes and apartments in your target neighbourhood with instant
                     clarity.
                   </p>
                   <div className="journey-meta">
                     <span>
-                      <i className="fa-solid fa-compass" aria-hidden="true" /> Neighbourhood Search
+                      <i className="fa-solid fa-compass" aria-hidden="true" />{' '}
+                      <span data-i18n="hiw_page.j1_meta">Neighbourhood Search</span>
                     </span>
                   </div>
                 </article>
@@ -325,17 +346,19 @@ const HowItWorks = () => {
                     <div className="journey-icon" aria-hidden="true">
                       <i className="fa-solid fa-heart" />
                     </div>
-                    <span className="journey-pill">02 &middot; Match</span>
+                    <span className="journey-pill" data-i18n-html="hiw_page.j2_pill">
+                      02 &middot; Match
+                    </span>
                   </div>
-                  <h3>Compare &amp; Save</h3>
-                  <p>
+                  <h3 data-i18n-html="hiw_page.j2_title">Compare &amp; Save</h3>
+                  <p data-i18n="hiw_page.j2_desc">
                     Review details side by side and save the listings that fit your lifestyle and
                     budget.
                   </p>
                   <div className="journey-meta">
                     <span>
-                      <i className="fa-solid fa-sliders" aria-hidden="true" /> Side-by-Side
-                      Shortlist
+                      <i className="fa-solid fa-sliders" aria-hidden="true" />{' '}
+                      <span data-i18n="hiw_page.j2_meta">Side-by-Side Shortlist</span>
                     </span>
                   </div>
                 </article>
@@ -350,16 +373,19 @@ const HowItWorks = () => {
                     <div className="journey-icon" aria-hidden="true">
                       <i className="fa-solid fa-key" />
                     </div>
-                    <span className="journey-pill">03 &middot; Move</span>
+                    <span className="journey-pill" data-i18n-html="hiw_page.j3_pill">
+                      03 &middot; Move
+                    </span>
                   </div>
-                  <h3>Move Forward</h3>
-                  <p>
+                  <h3 data-i18n="hiw_page.j3_title">Move Forward</h3>
+                  <p data-i18n="hiw_page.j3_desc">
                     Take the next step supported by the app with clarity, speed, and total
                     confidence.
                   </p>
                   <div className="journey-meta">
                     <span>
-                      <i className="fa-solid fa-circle-check" aria-hidden="true" /> Ready to Act
+                      <i className="fa-solid fa-circle-check" aria-hidden="true" />{' '}
+                      <span data-i18n="hiw_page.j3_meta">Ready to Act</span>
                     </span>
                   </div>
                 </article>
@@ -374,13 +400,18 @@ const HowItWorks = () => {
         <div className="container">
           <div className="row g-5 align-items-stretch timeline-split">
             <div className="col-lg-5" data-reveal="left">
-              <span className="eyebrow">Common Questions</span>
-              <h2 className="section-title">Everything about getting started.</h2>
-              <p className="section-lead">
+              <span className="eyebrow" data-i18n="hiw_page.faq_eyebrow">
+                Common Questions
+              </span>
+              <h2 className="section-title" data-i18n="hiw_page.faq_title">
+                Everything about getting started.
+              </h2>
+              <p className="section-lead" data-i18n="hiw_page.faq_lead">
                 Need more answers? Visit our Help Centre or reach out to our team directly.
               </p>
               <Link className="btn-brand btn-navy mt-4" to="/help">
-                Visit Help Centre <i className="fa-solid fa-arrow-right" aria-hidden="true" />
+                <span data-i18n="hiw_page.faq_cta">Visit Help Centre</span>{' '}
+                <i className="fa-solid fa-arrow-right" aria-hidden="true" />
               </Link>
             </div>
             <div className="col-lg-7" data-reveal="right">
@@ -394,6 +425,7 @@ const HowItWorks = () => {
                       data-bs-target="#hiwFaq1"
                       aria-expanded="true"
                       aria-controls="hiwFaq1"
+                      data-i18n="hiw_page.faq1_q"
                     >
                       Which devices support SpeddyProp?
                     </button>
@@ -403,7 +435,7 @@ const HowItWorks = () => {
                     className="accordion-collapse collapse show"
                     data-bs-parent="#hiwFaq"
                   >
-                    <div className="accordion-body">
+                    <div className="accordion-body" data-i18n="hiw_page.faq1_a">
                       SpeddyProp is designed for both iOS (App Store) and Android (Google Play)
                       smartphones.
                     </div>
@@ -418,6 +450,7 @@ const HowItWorks = () => {
                       data-bs-target="#hiwFaq2"
                       aria-expanded="false"
                       aria-controls="hiwFaq2"
+                      data-i18n="hiw_page.faq2_q"
                     >
                       Can I save properties to compare later?
                     </button>
@@ -427,7 +460,7 @@ const HowItWorks = () => {
                     className="accordion-collapse collapse"
                     data-bs-parent="#hiwFaq"
                   >
-                    <div className="accordion-body">
+                    <div className="accordion-body" data-i18n="hiw_page.faq2_a">
                       Yes. You can favourite properties while browsing so your top options stay easy
                       to revisit.
                     </div>
@@ -442,6 +475,7 @@ const HowItWorks = () => {
                       data-bs-target="#hiwFaq3"
                       aria-expanded="false"
                       aria-controls="hiwFaq3"
+                      data-i18n="hiw_page.faq3_q"
                     >
                       How do I switch between English and Spanish?
                     </button>
@@ -451,7 +485,7 @@ const HowItWorks = () => {
                     className="accordion-collapse collapse"
                     data-bs-parent="#hiwFaq"
                   >
-                    <div className="accordion-body">
+                    <div className="accordion-body" data-i18n="hiw_page.faq3_a">
                       Use the EN / ES toggle in the top navigation bar on any page to switch
                       language preferences.
                     </div>

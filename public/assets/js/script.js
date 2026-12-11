@@ -142,7 +142,94 @@
       "ui.social_media": "Social media",
       "hero.thumb_1": "Show slide 1",
       "hero.thumb_2": "Show slide 2",
-      "hero.thumb_3": "Show slide 3"
+      "hero.thumb_3": "Show slide 3",
+      "hiw_page.hero_title": "Your property journey <em>made simple.</em>",
+      "hiw_page.hero_lead": "From your first search to your next move, SpeddyProp keeps every step clear, fast, and organized on mobile.",
+      "hiw_page.process_eyebrow": "Step-By-Step Process",
+      "hiw_page.process_title": "Five simple steps from download to move.",
+      "hiw_page.process_lead": "Follow a straightforward mobile workflow built to eliminate guesswork and keep your favourite properties in one place.",
+      "hiw_page.step3_title": "Discover Property Details",
+      "hiw_page.step3_desc": "View photos, room counts, and key features for each listing together in one clean screen.",
+      "hiw_page.step4_title": "Compare Your Options",
+      "hiw_page.step4_desc": "Save your favourite homes and apartments so you can weigh what matters most side by side.",
+      "hiw_page.effortless_eyebrow": "Why It Feels Effortless",
+      "hiw_page.effortless_title": "How SpeddyProp simplifies property discovery.",
+      "hiw_page.card1_title": "Consistent Layout",
+      "hiw_page.card1_desc": "Every listing follows a uniform structure so you never waste time hunting for basic details.",
+      "hiw_page.card2_title": "Fast Filtering",
+      "hiw_page.card2_desc": "Switch between All, Houses, and Apartments or search a location in seconds.",
+      "hiw_page.card3_title": "Always Organized",
+      "hiw_page.card3_desc": "Keep your saved shortlist ready whenever you visit neighbourhoods or compare options.",
+      "hiw_page.app_eyebrow": "App Interface",
+      "hiw_page.app_title": "Explore the SpeddyProp mobile experience.",
+      "hiw_page.app_lead": "Built from the ground up for comfortable one-handed browsing on your phone.",
+      "hiw_page.app_check1": "Instant search bar for location or property",
+      "hiw_page.app_check2": "Quick category chips and featured property cards",
+      "hiw_page.app_check3": "Clean bottom navigation for Home, Search, Favourites, and Profile",
+      "hiw_page.journey_eyebrow": "Your Search Journey",
+      "hiw_page.journey_lead": "From your first search to your front door — three seamless stages designed around how you actually look for a home.",
+      "hiw_page.j1_pill": "01 &middot; Find",
+      "hiw_page.j1_title": "Discover Options",
+      "hiw_page.j1_desc": "Explore available homes and apartments in your target neighbourhood with instant clarity.",
+      "hiw_page.j1_meta": "Neighbourhood Search",
+      "hiw_page.j2_pill": "02 &middot; Match",
+      "hiw_page.j2_title": "Compare &amp; Save",
+      "hiw_page.j2_desc": "Review details side by side and save the listings that fit your lifestyle and budget.",
+      "hiw_page.j2_meta": "Side-by-Side Shortlist",
+      "hiw_page.j3_pill": "03 &middot; Move",
+      "hiw_page.j3_title": "Move Forward",
+      "hiw_page.j3_desc": "Take the next step supported by the app with clarity, speed, and total confidence.",
+      "hiw_page.j3_meta": "Ready to Act",
+      "hiw_page.faq_eyebrow": "Common Questions",
+      "hiw_page.faq_title": "Everything about getting started.",
+      "hiw_page.faq_lead": "Need more answers? Visit our Help Centre or reach out to our team directly.",
+      "hiw_page.faq_cta": "Visit Help Centre",
+      "hiw_page.faq1_q": "Which devices support SpeddyProp?",
+      "hiw_page.faq1_a": "SpeddyProp is designed for both iOS (App Store) and Android (Google Play) smartphones.",
+      "hiw_page.faq2_q": "Can I save properties to compare later?",
+      "hiw_page.faq2_a": "Yes. You can favourite properties while browsing so your top options stay easy to revisit.",
+      "hiw_page.faq3_q": "How do I switch between English and Spanish?",
+      "hiw_page.faq3_a": "Use the EN / ES toggle in the top navigation bar on any page to switch language preferences.",
+      "help_page.hero_title": "How can we <em>help you?</em>",
+      "help_page.hero_lead": "Search frequently asked questions about using SpeddyProp or reach out to our support team.",
+      "help_page.search_label": "Search help topics",
+      "help_page.search_placeholder": "Search questions (e.g., download, favourites, language)...",
+      "help_page.faq1_q": "How do I download the SpeddyProp mobile app?",
+      "help_page.faq1_a": "You can download SpeddyProp from the Apple App Store or Google Play using the download buttons on our homepage and footer.",
+      "help_page.faq2_q": "How do I search and filter properties?",
+      "help_page.faq2_a": "Use the search bar inside the app to enter a location or property type, then apply filters to narrow down homes or apartments that match your criteria.",
+      "help_page.faq3_q": "How can I save my favourite properties?",
+      "help_page.faq3_a": "Tap the heart icon on any property card to save it to your favourites list so you can compare your top picks anytime.",
+      "help_page.faq4_q": "Is SpeddyProp available in English and Spanish?",
+      "help_page.faq4_a": "Yes. You can switch between English (EN) and Spanish (ES) at any time using the language switcher in the top header.",
+      "help_page.faq5_q": "How do I contact SpeddyProp support?",
+      "help_page.faq5_a_prefix": "Visit our",
+      "help_page.faq5_a_mid": "page or email us directly at",
+      "help_page.empty_prefix": "No matching questions found. Try another keyword or",
+      "help_page.empty_link": "contact our team",
+      "privacy_page.eyebrow": "Legal",
+      "privacy_page.hero_title": "Privacy <em>Policy</em>",
+      "privacy_page.hero_lead": "How SpeddyProp handles website preferences, enquiries, and user privacy.",
+      "privacy_page.h1": "1. Information We Collect",
+      "privacy_page.p1": "When you visit our website or contact us, we only collect information you voluntarily provide—such as your name, email address, and enquiry message—along with basic browser preferences like your selected display language (<code>speddy_lang</code> stored locally in your browser).",
+      "privacy_page.h2": "2. How We Use Information",
+      "privacy_page.li1": "To respond to support requests, feedback, or business enquiries.",
+      "privacy_page.li2": "To remember your chosen language preference (English or Spanish) across pages.",
+      "privacy_page.li3": "To maintain and improve the SpeddyProp website and mobile application experience.",
+      "privacy_page.h3": "3. Data Sharing &amp; Security",
+      "privacy_page.p3": "We do not sell your personal information. Access to enquiry details is limited to team members handling your request.",
+      "privacy_page.h4": "4. Contact",
+      "privacy_page.p4_prefix": "For privacy-related questions, please contact us at",
+      "terms_page.hero_title": "Terms of <em>Service</em>",
+      "terms_page.hero_lead": "Terms governing your access to the SpeddyProp website and mobile application.",
+      "terms_page.h1": "1. Acceptance of Terms",
+      "terms_page.p1": "By accessing the SpeddyProp website or mobile application, you agree to comply with these Terms of Service and all applicable laws.",
+      "terms_page.h2": "2. Use of the Service",
+      "terms_page.p2": "SpeddyProp provides a real estate metasearch experience designed to help users discover and compare property information. Property details and availability are subject to change.",
+      "terms_page.h3": "3. Intellectual Property",
+      "terms_page.p3": "All SpeddyProp branding, logos, interface designs, and written content on this website belong to SpeddyProp and may not be reproduced without permission.",
+      "terms_page.h4": "4. Contact",
+      "terms_page.p4_prefix": "If you have questions about these terms, reach out to"
     },
     es: {
       "nav.home": "Inicio",
@@ -267,7 +354,94 @@
       "ui.social_media": "Redes sociales",
       "hero.thumb_1": "Mostrar diapositiva 1",
       "hero.thumb_2": "Mostrar diapositiva 2",
-      "hero.thumb_3": "Mostrar diapositiva 3"
+      "hero.thumb_3": "Mostrar diapositiva 3",
+      "hiw_page.hero_title": "Tu camino inmobiliario <em>simplificado.</em>",
+      "hiw_page.hero_lead": "Desde tu primera búsqueda hasta tu próxima mudanza, SpeddyProp mantiene cada paso claro, rápido y organizado en tu móvil.",
+      "hiw_page.process_eyebrow": "Proceso Paso a Paso",
+      "hiw_page.process_title": "Cinco pasos sencillos desde la descarga hasta la mudanza.",
+      "hiw_page.process_lead": "Sigue un flujo móvil directo diseñado para eliminar dudas y mantener tus propiedades favoritas en un solo lugar.",
+      "hiw_page.step3_title": "Descubre Detalles de la Propiedad",
+      "hiw_page.step3_desc": "Consulta fotos, número de habitaciones y características clave de cada anuncio en una sola pantalla limpia.",
+      "hiw_page.step4_title": "Compara Tus Opciones",
+      "hiw_page.step4_desc": "Guarda tus casas y departamentos favoritos para evaluar lo que más importa lado a lado.",
+      "hiw_page.effortless_eyebrow": "Por Qué Se Siente Sin Esfuerzo",
+      "hiw_page.effortless_title": "Cómo SpeddyProp simplifica la búsqueda de propiedades.",
+      "hiw_page.card1_title": "Diseño Consistente",
+      "hiw_page.card1_desc": "Cada propiedad sigue una estructura uniforme para que nunca pierdas tiempo buscando datos básicos.",
+      "hiw_page.card2_title": "Filtrado Rápido",
+      "hiw_page.card2_desc": "Cambia entre Todos, Casas y Departamentos o busca una ubicación en segundos.",
+      "hiw_page.card3_title": "Siempre Organizado",
+      "hiw_page.card3_desc": "Ten tu lista de favoritos lista cada vez que visites vecindarios o compares opciones.",
+      "hiw_page.app_eyebrow": "Interfaz de la App",
+      "hiw_page.app_title": "Explora la experiencia móvil de SpeddyProp.",
+      "hiw_page.app_lead": "Creada desde cero para navegar cómodamente con una sola mano en tu teléfono.",
+      "hiw_page.app_check1": "Barra de búsqueda instantánea por ubicación o propiedad",
+      "hiw_page.app_check2": "Filtros rápidos por categoría y tarjetas de propiedades destacadas",
+      "hiw_page.app_check3": "Navegación inferior limpia para Inicio, Buscar, Favoritos y Perfil",
+      "hiw_page.journey_eyebrow": "Tu Camino de Búsqueda",
+      "hiw_page.journey_lead": "Desde tu primera búsqueda hasta la puerta de tu hogar: tres etapas fluidas diseñadas en torno a cómo buscas vivienda.",
+      "hiw_page.j1_pill": "01 &middot; Busca",
+      "hiw_page.j1_title": "Descubre Opciones",
+      "hiw_page.j1_desc": "Explora casas y departamentos disponibles en tu vecindario objetivo con claridad instantánea.",
+      "hiw_page.j1_meta": "Búsqueda por Vecindario",
+      "hiw_page.j2_pill": "02 &middot; Conecta",
+      "hiw_page.j2_title": "Compara y Guarda",
+      "hiw_page.j2_desc": "Revisa detalles lado a lado y guarda los anuncios que se adapten a tu estilo de vida y presupuesto.",
+      "hiw_page.j2_meta": "Lista Comparativa",
+      "hiw_page.j3_pill": "03 &middot; Múdate",
+      "hiw_page.j3_title": "Avanza con Confianza",
+      "hiw_page.j3_desc": "Da el siguiente paso respaldado por la app con claridad, rapidez y total confianza.",
+      "hiw_page.j3_meta": "Listo para Actuar",
+      "hiw_page.faq_eyebrow": "Preguntas Frecuentes",
+      "hiw_page.faq_title": "Todo sobre cómo empezar.",
+      "hiw_page.faq_lead": "¿Necesitas más respuestas? Visita nuestro Centro de Ayuda o comunícate directamente con nuestro equipo.",
+      "hiw_page.faq_cta": "Visitar Centro de Ayuda",
+      "hiw_page.faq1_q": "¿Qué dispositivos son compatibles con SpeddyProp?",
+      "hiw_page.faq1_a": "SpeddyProp está diseñada para teléfonos inteligentes iOS (App Store) y Android (Google Play).",
+      "hiw_page.faq2_q": "¿Puedo guardar propiedades para compararlas después?",
+      "hiw_page.faq2_a": "Sí. Puedes marcar propiedades como favoritas mientras navegas para volver fácilmente a tus mejores opciones.",
+      "hiw_page.faq3_q": "¿Cómo cambio entre inglés y español?",
+      "hiw_page.faq3_a": "Usa el selector EN / ES en la barra de navegación superior en cualquier página para cambiar tu preferencia de idioma.",
+      "help_page.hero_title": "¿Cómo podemos <em>ayudarte?</em>",
+      "help_page.hero_lead": "Busca preguntas frecuentes sobre el uso de SpeddyProp o comunícate con nuestro equipo de soporte.",
+      "help_page.search_label": "Buscar temas de ayuda",
+      "help_page.search_placeholder": "Buscar preguntas (ej. descargar, favoritos, idioma)...",
+      "help_page.faq1_q": "¿Cómo descargo la aplicación móvil de SpeddyProp?",
+      "help_page.faq1_a": "Puedes descargar SpeddyProp desde Apple App Store o Google Play usando los botones de descarga en nuestra página de inicio y pie de página.",
+      "help_page.faq2_q": "¿Cómo busco y filtro propiedades?",
+      "help_page.faq2_a": "Usa la barra de búsqueda dentro de la app para ingresar una ubicación o tipo de propiedad, y aplica filtros para encontrar casas o departamentos que coincidan con tus criterios.",
+      "help_page.faq3_q": "¿Cómo puedo guardar mis propiedades favoritas?",
+      "help_page.faq3_a": "Toca el ícono de corazón en cualquier tarjeta de propiedad para guardarla en tu lista de favoritos y comparar tus mejores opciones en cualquier momento.",
+      "help_page.faq4_q": "¿SpeddyProp está disponible en inglés y español?",
+      "help_page.faq4_a": "Sí. Puedes cambiar entre inglés (EN) y español (ES) en cualquier momento usando el selector de idioma en el encabezado superior.",
+      "help_page.faq5_q": "¿Cómo contacto al soporte de SpeddyProp?",
+      "help_page.faq5_a_prefix": "Visita nuestra página de",
+      "help_page.faq5_a_mid": "o escríbenos directamente a",
+      "help_page.empty_prefix": "No se encontraron preguntas coincidentes. Prueba otra palabra clave o",
+      "help_page.empty_link": "contacta a nuestro equipo",
+      "privacy_page.eyebrow": "Legal",
+      "privacy_page.hero_title": "Política de <em>Privacidad</em>",
+      "privacy_page.hero_lead": "Cómo SpeddyProp maneja las preferencias del sitio web, consultas y privacidad del usuario.",
+      "privacy_page.h1": "1. Información que Recopilamos",
+      "privacy_page.p1": "Cuando visitas nuestro sitio web o nos contactas, solo recopilamos la información que proporcionas voluntariamente —como tu nombre, correo electrónico y mensaje de consulta— junto con preferencias básicas del navegador como el idioma seleccionado (<code>speddy_lang</code> guardado localmente en tu navegador).",
+      "privacy_page.h2": "2. Cómo Usamos la Información",
+      "privacy_page.li1": "Para responder a solicitudes de soporte, comentarios o consultas comerciales.",
+      "privacy_page.li2": "Para recordar tu preferencia de idioma elegida (inglés o español) en todas las páginas.",
+      "privacy_page.li3": "Para mantener y mejorar la experiencia del sitio web y la aplicación móvil de SpeddyProp.",
+      "privacy_page.h3": "3. Uso Compartido y Seguridad de Datos",
+      "privacy_page.p3": "No vendemos tu información personal. El acceso a los detalles de tu consulta se limita a los miembros del equipo que atienden tu solicitud.",
+      "privacy_page.h4": "4. Contacto",
+      "privacy_page.p4_prefix": "Si tienes preguntas sobre privacidad, contáctanos en",
+      "terms_page.hero_title": "Términos del <em>Servicio</em>",
+      "terms_page.hero_lead": "Términos que rigen tu acceso al sitio web y la aplicación móvil de SpeddyProp.",
+      "terms_page.h1": "1. Aceptación de los Términos",
+      "terms_page.p1": "Al acceder al sitio web o la aplicación móvil de SpeddyProp, aceptas cumplir con estos Términos del Servicio y todas las leyes aplicables.",
+      "terms_page.h2": "2. Uso del Servicio",
+      "terms_page.p2": "SpeddyProp ofrece una experiencia de metabúsqueda inmobiliaria diseñada para ayudar a los usuarios a descubrir y comparar información de propiedades. Los detalles y la disponibilidad están sujetos a cambios.",
+      "terms_page.h3": "3. Propiedad Intelectual",
+      "terms_page.p3": "Toda la marca, logotipos, diseños de interfaz y contenido escrito de SpeddyProp en este sitio web pertenecen a SpeddyProp y no pueden reproducirse sin permiso.",
+      "terms_page.h4": "4. Contacto",
+      "terms_page.p4_prefix": "Si tienes preguntas sobre estos términos, comunícate a"
     }
   };
 
@@ -318,6 +492,14 @@
       }
     });
 
+    // Placeholder replacement for [data-i18n-placeholder]
+    $$("[data-i18n-placeholder]").forEach((el) => {
+      const key = el.dataset.i18nPlaceholder;
+      if (dict[key] !== undefined) {
+        el.setAttribute("placeholder", dict[key]);
+      }
+    });
+
     // Update meta title and description (only on homepage so inner pages keep their own SEO metadata)
     const isHome = !document.body.dataset.page;
     if (isHome && dict["meta.title"]) document.title = dict["meta.title"];
@@ -363,9 +545,6 @@
   }
 
   function initLanguageSwitcher() {
-    const langBtns = $$(".lang-btn");
-    if (!langBtns.length) return;
-
     let initialLang = "en";
     try {
       const stored = localStorage.getItem("speddy_lang");
@@ -376,18 +555,11 @@
       initialLang = "en";
     }
 
-    langBtns.forEach((btn) => {
-      btn.addEventListener("click", () => {
-        const lang = btn.dataset.lang;
-        if (lang && lang !== currentLang) {
-          setLanguage(lang, true);
-        }
-      });
-    });
-
     // Default in English (or stored preference)
     setLanguage(initialLang, false);
   }
+
+  window.setSpeddyLanguage = setLanguage;
 
   /* ---------- Store buttons ---------- */
   function initStoreLinks() {
@@ -419,6 +591,7 @@
   /* ---------- Navigation ---------- */
   function initNavigation() {
     const header = $("#siteHeader");
+    if (!header) return;
     const menu = $("#mainMenu");
     const closeBtn = $("#menuClose");
     const toggler = $(".navbar-toggler");
@@ -745,8 +918,8 @@
     hasScrollTrigger = hasGsap && typeof window.ScrollTrigger !== "undefined";
     if (hasScrollTrigger) window.gsap.registerPlugin(window.ScrollTrigger);
 
-    // Run global listeners (navbar, language switcher, back-to-top, year) only once
-    if (document.body.dataset.spGlobalInit !== "1") {
+    // Run global listeners (navbar, language switcher, year) only once after header is mounted
+    if (document.body.dataset.spGlobalInit !== "1" && $("#siteHeader")) {
       document.body.dataset.spGlobalInit = "1";
       initLanguageSwitcher();
       initYear();
@@ -769,7 +942,6 @@
     initScrollAnimations();
     initBlogFilters();
     initHelpSearch();
-    initContactForm();
     initNewsletterForm();
     initBlogExtras();
   }

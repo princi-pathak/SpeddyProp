@@ -23,10 +23,10 @@ const Help = () => {
           <span className="eyebrow" data-i18n="footer.support">
             Support
           </span>
-          <h1>
+          <h1 data-i18n-html="help_page.hero_title">
             How can we <em>help you?</em>
           </h1>
-          <p className="section-lead">
+          <p className="section-lead" data-i18n="help_page.hero_lead">
             Search frequently asked questions about using SpeddyProp or reach out to our support
             team.
           </p>
@@ -39,7 +39,11 @@ const Help = () => {
           <div className="row justify-content-center">
             <div className="col-lg-9">
               <div className="sp-form mb-4">
-                <label htmlFor="helpSearch" className="form-label visually-hidden">
+                <label
+                  htmlFor="helpSearch"
+                  className="form-label visually-hidden"
+                  data-i18n="help_page.search_label"
+                >
                   Search help topics
                 </label>
                 <div className="input-group">
@@ -51,6 +55,7 @@ const Help = () => {
                     id="helpSearch"
                     className="form-control border-start-0"
                     placeholder="Search questions (e.g., download, favourites, language)..."
+                    data-i18n-placeholder="help_page.search_placeholder"
                   />
                 </div>
               </div>
@@ -65,6 +70,7 @@ const Help = () => {
                       data-bs-target="#faq1"
                       aria-expanded="true"
                       aria-controls="faq1"
+                      data-i18n="help_page.faq1_q"
                     >
                       How do I download the SpeddyProp mobile app?
                     </button>
@@ -74,7 +80,7 @@ const Help = () => {
                     className="accordion-collapse collapse show"
                     data-bs-parent="#helpAccordion"
                   >
-                    <div className="accordion-body">
+                    <div className="accordion-body" data-i18n="help_page.faq1_a">
                       You can download SpeddyProp from the Apple App Store or Google Play using the
                       download buttons on our homepage and footer.
                     </div>
@@ -90,6 +96,7 @@ const Help = () => {
                       data-bs-target="#faq2"
                       aria-expanded="false"
                       aria-controls="faq2"
+                      data-i18n="help_page.faq2_q"
                     >
                       How do I search and filter properties?
                     </button>
@@ -99,7 +106,7 @@ const Help = () => {
                     className="accordion-collapse collapse"
                     data-bs-parent="#helpAccordion"
                   >
-                    <div className="accordion-body">
+                    <div className="accordion-body" data-i18n="help_page.faq2_a">
                       Use the search bar inside the app to enter a location or property type, then
                       apply filters to narrow down homes or apartments that match your criteria.
                     </div>
@@ -115,6 +122,7 @@ const Help = () => {
                       data-bs-target="#faq3"
                       aria-expanded="false"
                       aria-controls="faq3"
+                      data-i18n="help_page.faq3_q"
                     >
                       How can I save my favourite properties?
                     </button>
@@ -124,7 +132,7 @@ const Help = () => {
                     className="accordion-collapse collapse"
                     data-bs-parent="#helpAccordion"
                   >
-                    <div className="accordion-body">
+                    <div className="accordion-body" data-i18n="help_page.faq3_a">
                       Tap the heart icon on any property card to save it to your favourites list so
                       you can compare your top picks anytime.
                     </div>
@@ -140,6 +148,7 @@ const Help = () => {
                       data-bs-target="#faq4"
                       aria-expanded="false"
                       aria-controls="faq4"
+                      data-i18n="help_page.faq4_q"
                     >
                       Is SpeddyProp available in English and Spanish?
                     </button>
@@ -149,7 +158,7 @@ const Help = () => {
                     className="accordion-collapse collapse"
                     data-bs-parent="#helpAccordion"
                   >
-                    <div className="accordion-body">
+                    <div className="accordion-body" data-i18n="help_page.faq4_a">
                       Yes. You can switch between English (EN) and Spanish (ES) at any time using
                       the language switcher in the top header.
                     </div>
@@ -165,6 +174,7 @@ const Help = () => {
                       data-bs-target="#faq5"
                       aria-expanded="false"
                       aria-controls="faq5"
+                      data-i18n="help_page.faq5_q"
                     >
                       How do I contact SpeddyProp support?
                     </button>
@@ -175,7 +185,11 @@ const Help = () => {
                     data-bs-parent="#helpAccordion"
                   >
                     <div className="accordion-body">
-                      Visit our <Link to="/contact">Contact Us</Link> page or email us directly at{' '}
+                      <span data-i18n="help_page.faq5_a_prefix">Visit our</span>{' '}
+                      <Link to="/contact" data-i18n="footer.contact_us">
+                        Contact Us
+                      </Link>{' '}
+                      <span data-i18n="help_page.faq5_a_mid">page or email us directly at</span>{' '}
                       <a href="mailto:klever_correa@innovatechglobal.com">
                         klever_correa@innovatechglobal.com
                       </a>
@@ -186,8 +200,13 @@ const Help = () => {
               </div>
 
               <p id="helpEmpty" className="text-center text-muted py-4" hidden>
-                No matching questions found. Try another keyword or{' '}
-                <Link to="/contact">contact our team</Link>.
+                <span data-i18n="help_page.empty_prefix">
+                  No matching questions found. Try another keyword or
+                </span>{' '}
+                <Link to="/contact" data-i18n="help_page.empty_link">
+                  contact our team
+                </Link>
+                .
               </p>
             </div>
           </div>

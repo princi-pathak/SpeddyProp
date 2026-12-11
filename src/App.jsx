@@ -2,6 +2,8 @@ import { lazy, Suspense, useEffect, useState } from 'react';
 import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
+import { ToastContainer } from 'react-toastify';
+import 'react-toastify/dist/ReactToastify.css';
 import Layout from './components/Layout';
 
 const Home = lazy(() => import('./pages/Home'));
@@ -54,6 +56,9 @@ const PAGE_META = {
     page: 'terms',
   },
 };
+
+console.log("10/12/2026","5:55pm");
+
 
 function PageEffects() {
   const { pathname } = useLocation();
@@ -135,7 +140,7 @@ function BackToTop() {
 
 function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/">
       <PageEffects />
       {/* Logo mark (temporary SVG recreation of the SpeddyProp logo; swap for the real logo file when ready) */}
       <svg className="hidden-svg" aria-hidden="true" focusable="false">
@@ -184,6 +189,7 @@ function App() {
         </Routes>
       </Suspense>
       <BackToTop />
+      <ToastContainer position="top-right" autoClose={3000} />
       <div className="toast-note" id="toastNote" role="status" aria-live="polite" />
     </BrowserRouter>
   );

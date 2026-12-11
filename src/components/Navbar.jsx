@@ -1,7 +1,36 @@
-import React from 'react'
+import React, { useEffect, useState } from 'react'
 import { Link, NavLink } from 'react-router-dom'
 
+const getInitialLang = () => {
+    try {
+        return localStorage.getItem('speddy_lang') === 'es' ? 'es' : 'en'
+    } catch {
+        return 'en'
+    }
+}
+
 const Navbar = () => {
+    const [lang, setLang] = useState(getInitialLang)
+
+    useEffect(() => {
+        if (typeof window.setSpeddyLanguage === 'function') {
+            window.setSpeddyLanguage(lang, false)
+        }
+    }, [lang])
+
+    const handleLangSelect = (nextLang) => {
+        if (nextLang === lang) return
+        setLang(nextLang)
+        try {
+            localStorage.setItem('speddy_lang', nextLang)
+        } catch {
+            /* ignore localStorage errors */
+        }
+        if (typeof window.setSpeddyLanguage === 'function') {
+            window.setSpeddyLanguage(nextLang, true)
+        }
+    }
+
     return (
         <>
             {/* ================= HEADER ================= */}
@@ -27,19 +56,21 @@ const Navbar = () => {
                             >
                                 <button
                                     type="button"
-                                    className="lang-btn active"
+                                    className={`lang-btn${lang === 'en' ? ' active' : ''}`}
                                     data-lang="en"
-                                    aria-pressed="true"
+                                    aria-pressed={lang === 'en' ? 'true' : 'false'}
                                     aria-label="English"
+                                    onClick={() => handleLangSelect('en')}
                                 >
                                     EN
                                 </button>
                                 <button
                                     type="button"
-                                    className="lang-btn"
+                                    className={`lang-btn${lang === 'es' ? ' active' : ''}`}
                                     data-lang="es"
-                                    aria-pressed="false"
+                                    aria-pressed={lang === 'es' ? 'true' : 'false'}
                                     aria-label="Español"
+                                    onClick={() => handleLangSelect('es')}
                                 >
                                     ES
                                 </button>
